@@ -9,7 +9,7 @@ Bản mô phỏng chạy trong trình duyệt, chỉ gồm một file `index.htm
 2. Bấm dấu **+** ở góc trên, chọn **New repository**.
 3. **Repository name**: `casio580`. Chọn **Public** (tài khoản miễn phí cần để Public). Bấm **Create repository**.
 4. Trong trang vừa tạo, bấm liên kết **uploading an existing file**.
-5. Chọn hai file `index.html` và `README.md`, rồi bấm **Commit changes**.
+5. Chọn **tất cả** các file đã giải nén, rồi bấm **Commit changes**.
    Tên file phải đúng là `index.html`.
 6. Vào **Settings** → **Pages** (mục "Code and automation").
 7. Ở **Build and deployment** → **Source**, chọn **Deploy from a branch**.
@@ -22,7 +22,7 @@ Bản mô phỏng chạy trong trình duyệt, chỉ gồm một file `index.htm
 - **Android (Chrome):** mở địa chỉ trên → menu ⋮ → **Thêm vào màn hình chính**.
 - **iPhone (Safari):** mở địa chỉ trên → nút **Chia sẻ** → **Thêm vào MH chính**.
 
-Lối tắt này vẫn cần mạng để tải trang.
+Trên Android, nếu có mục **Cài đặt ứng dụng** thì chọn mục đó. Ứng dụng vẫn cần mạng để tải trang.
 
 ## Dùng không cần mạng (máy tính)
 
