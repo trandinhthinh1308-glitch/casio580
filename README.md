@@ -1,4 +1,4 @@
-# Máy tính Casio fx-580VN X (mô phỏng trên web)
+# Máy Tính ChemFx (mô phỏng fx-580VN X trên web)
 
 Bản mô phỏng chạy trong trình duyệt, chỉ gồm một file `index.html`.
 Đây không phải sản phẩm chính thức của Casio.
